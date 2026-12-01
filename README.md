@@ -119,7 +119,7 @@ Each subject has its own repository branch. [Master’s Hub](https://masters-hub
 
 ## Languages
 
-Ukrainian - native | English - CEFR B1-B2 | Swedish - beginner
+Ukrainian - native | Russian - native | English - CEFR B1-B2 | Swedish - beginner
 
 ## Contact
 
