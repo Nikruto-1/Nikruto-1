@@ -92,11 +92,15 @@ My main focus is ASP.NET Core, PostgreSQL, Entity Framework Core, JWT authentica
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [Portfolio](https://github.com/Nikruto-1/portfolio) | Multilingual developer portfolio and resume site | React, TypeScript, Vite, Tailwind CSS |
-| [Client Portfolio](https://github.com/Nikruto-1/nickolas-client-portfolio) | Client-facing link hub and service page | React, TypeScript, ASP.NET Core |
-| [University Projects](https://github.com/Nikruto-1/University-Projects) · [Live demos](https://masters-hub-nikruto.vercel.app/) | Public master's coursework and interactive applications on Master’s Hub | C#, ASP.NET Core, Python, DuckDB, JavaScript, Docker |
-| AutoAlexDE.Api | Commercial backend API for an automotive business | ASP.NET Core, C#, PostgreSQL, EF Core, JWT, Cloudinary, MailKit, GDPR |
-| Task Management Web App | Personal full-stack task app | ASP.NET Core, PostgreSQL, Bootstrap, Git |
+| **AutoAlexDE** · [Website](https://autoalex.net/) | Commercial vehicle catalogue with customer enquiries, authentication and admin tools. Private source. | C#, ASP.NET Core, React, PostgreSQL, EF Core, JWT |
+| [NickolasGames](https://github.com/Nikruto-1/NickolasGames) · [Play](https://games.nickolasspace.com/) | Multilingual browser games for local play, including party games and checkers, with offline support. | React, JavaScript/TypeScript, Vite, Tailwind CSS |
+| [NickolasSpace](https://github.com/Nikruto-1/NickolasSpace-Frontend) · [Website](https://nickolasspace.com/) | Web development and business automation service site with project case studies. | React, JavaScript, Vite, Tailwind CSS |
+| [University Projects](https://github.com/Nikruto-1/University-Projects) · [Live demos](https://masters-hub-nikruto.vercel.app/) | Master's coursework and interactive applications on Master’s Hub: optimisation, recommendation systems and big data processing. | C#, ASP.NET Core, Python, DuckDB, JavaScript, Docker |
+| [MediaParser](https://github.com/Nikruto-1/MediaParser) | Local public-profile research application with source management, search history and Excel export. | C#, ASP.NET Core MVC, EF Core, SQLite, Selenium |
+| [Portfolio](https://github.com/Nikruto-1/portfolio) · [Website](https://nikruto-1.github.io/portfolio/) | Multilingual developer portfolio and resume site. | React, TypeScript, Vite, Tailwind CSS |
+| **NickolasMusicBot** | Discord music bot with queue, playlist and playback controls. Private source. | C#, .NET 10, Discord.Net, Lavalink, Docker |
+
+NickolasGames runs as a static browser application. Its repository also contains a separate ASP.NET Core/SignalR session foundation.
 
 ## Academic projects
 
