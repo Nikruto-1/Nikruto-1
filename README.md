@@ -18,6 +18,9 @@
   <a href="https://nikruto-1.github.io/portfolio/">
     <img src="https://img.shields.io/badge/Portfolio-Visit-22d3b4?style=for-the-badge&logo=githubpages&logoColor=111111" alt="Portfolio" />
   </a>
+  <a href="https://masters-hub-nikruto.vercel.app/">
+    <img src="https://img.shields.io/badge/Master%27s_Hub-Live_Demos-65A30D?style=for-the-badge&logo=vercel&logoColor=white" alt="Master's Hub live demos" />
+  </a>
 </p>
 
 ---
@@ -91,8 +94,21 @@ My main focus is ASP.NET Core, PostgreSQL, Entity Framework Core, JWT authentica
 | --- | --- | --- |
 | [Portfolio](https://github.com/Nikruto-1/portfolio) | Multilingual developer portfolio and resume site | React, TypeScript, Vite, Tailwind CSS |
 | [Client Portfolio](https://github.com/Nikruto-1/nickolas-client-portfolio) | Client-facing link hub and service page | React, TypeScript, ASP.NET Core |
+| [University Projects](https://github.com/Nikruto-1/University-Projects) · [Live demos](https://masters-hub-nikruto.vercel.app/) | Public master's coursework and interactive applications on Master’s Hub | C#, ASP.NET Core, Python, DuckDB, JavaScript, Docker |
 | AutoAlexDE.Api | Commercial backend API for an automotive business | ASP.NET Core, C#, PostgreSQL, EF Core, JWT, Cloudinary, MailKit, GDPR |
 | Task Management Web App | Personal full-stack task app | ASP.NET Core, PostgreSQL, Bootstrap, Git |
+
+## Academic projects
+
+[University Projects](https://github.com/Nikruto-1/University-Projects) is my public collection of completed master's coursework. It brings together assignment descriptions, source code, reports, and working applications across three subjects:
+
+- **Computational Technologies** — swarm and evolutionary optimisation, routing, and forecasting.
+- **Recommendation Systems** — collaborative filtering, SVD, and content retrieval with BM25, FastText, and ColBERT.
+- **Big Data Processing** — MapReduce, ETL, SQL analytics, and cluster coordination with Apache ZooKeeper.
+
+Each subject has its own repository branch. [Master’s Hub](https://masters-hub-nikruto.vercel.app/) provides an English/Ukrainian interface for running the applications, adjusting parameters, and comparing results.
+
+**For students:** these projects are learning references. Study the approaches and build your own solution for your assignment. Please do not submit the included applications, code, or reports as your own work. Credit sources when using ideas or snippets and follow your course rules.
 
 ## GitHub stats
 
