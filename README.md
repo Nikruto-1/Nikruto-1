@@ -92,6 +92,7 @@ My main focus is ASP.NET Core, PostgreSQL, Entity Framework Core, JWT authentica
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [Nickolas CorpSpeak](https://github.com/Nikruto-1/corpspeak-ua) · [Live app](https://corpspeak-ua.vercel.app/en/) | Personal open-source web adaptation of [Corpspeak by Roman Belov](https://github.com/spyrae/corpspeak): bilingual AI workplace-message rewriting, jargon decoding and email analysis, with server-side LLM integration, Redis quotas and local history. Original attribution and MIT license retained. | React, TypeScript, Vite, Tailwind CSS, Vercel Functions, Groq API, Upstash Redis |
 | **AutoAlexDE** · [Website](https://autoalex.net/) | Commercial vehicle catalogue with customer enquiries, authentication and admin tools. Private source. | C#, ASP.NET Core, React, PostgreSQL, EF Core, JWT |
 | [NickolasGames](https://github.com/Nikruto-1/NickolasGames) · [Play](https://games.nickolasspace.com/) | Multilingual browser games for local play, including party games and checkers, with offline support. | React, JavaScript/TypeScript, Vite, Tailwind CSS |
 | [NickolasSpace](https://github.com/Nikruto-1/NickolasSpace-Frontend) · [Website](https://nickolasspace.com/) | Web development and business automation service site with project case studies. | React, JavaScript, Vite, Tailwind CSS |
